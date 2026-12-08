@@ -1,0 +1,66 @@
+{
+  "format_version": 2,
+  "created_at_utc": "2026-12-08T01:47:57.101393+00:00",
+  "model": "bge-m3",
+  "dim": 1024,
+  "scope": {
+    "tenant_id": "tenant_mdg_app_003",
+    "application_id": "mgd_ai_app_01_ap_southeast",
+    "user_id": "user_id_008_tenant_003"
+  },
+  "chunk_size": 800,
+  "chunk_overlap": 120,
+  "source_files": [
+    {
+      "file": "AI test_v1.1.docx",
+      "sha256": "b5f8b6cd5fde17282f5cfefeb94a26a77f613358b98c1b73977ffacf933b098a",
+      "chunks": 3
+    },
+    {
+      "file": "Standard Note_20260622.xlsx",
+      "sha256": "60c9928d9d31dac3812d6ed983a1d2c3d97ba07889877b0e23614205d159d5af",
+      "chunks": 587
+    },
+    {
+      "file": "test_chs.md",
+      "sha256": "789e3eb50a97708984e6e22b413a8feca9c5d8231c4919c864de49be59f0fb6b",
+      "chunks": 1
+    },
+    {
+      "file": "test_cht.md",
+      "sha256": "a7387f3dc833e655d2d02e72eaf645f44de588e7dea2d51d65da5fbd14522466",
+      "chunks": 1
+    },
+    {
+      "file": "test_en.md",
+      "sha256": "7ff81ecd5b974323174406de3bc7b2e1ea3ae264287aed41fae574849de4ae67",
+      "chunks": 1
+    },
+    {
+      "file": "test_th.md",
+      "sha256": "9dd9125581f14f3a5770296a5a418f9302a014a33c9517c6c59ab99a41e9ad57",
+      "chunks": 1
+    },
+    {
+      "file": "test_vn.md",
+      "sha256": "1995759f39c38c97ecda2645ca2200185954fbdbc4cf56649fd8ece60008be48",
+      "chunks": 1
+    }
+  ],
+  "total_chunks": 595,
+  "chunks_by_language": {
+    "zh-Hans": 591,
+    "zh-Hant": 1,
+    "en": 1,
+    "th": 1,
+    "vi": 1
+  },
+  "pgvector_target": {
+    "database": "rag_postgres_vec",
+    "schema": "rag",
+    "table": "chunks",
+    "embedding_column": "embedding vector(1024)"
+  },
+  "output_file": "embeddings.jsonl",
+  "encoding": "UTF-8, one JSON object per line"
+}
