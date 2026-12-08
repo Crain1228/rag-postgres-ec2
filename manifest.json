@@ -1,11 +1,11 @@
 {
   "format_version": 2,
-  "created_at_utc": "2026-12-08T02:20:43.455716+00:00",
+  "created_at_utc": "2026-12-08T03:07:06.878514+00:00",
   "model": "bge-m3",
   "dim": 1024,
   "scope": {
     "tenant_id": "tenant_mdg_app_003",
-    "application_id": "mgd_ai_app_01_ap_southeast",
+    "application_id": "mdg_ai_app_01_ap_southeast",
     "user_id": "user_id_008_tenant_003"
   },
   "chunk_size": 800,
