@@ -146,7 +146,7 @@ def main() -> None:
     try:
         with conn.cursor() as cur:
             cur.execute(SEARCH_SQL,
-                        (literal, *scope_params(scope), literal, literal, args.top_k))
+                        (literal, *scope_params(scope), literal, args.top_k))
             rows = cur.fetchall()
             langs = sorted({r[4] for r in rows})
             print(f"Top {len(rows)} results, languages: {', '.join(langs)}")
