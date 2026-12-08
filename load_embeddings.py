@@ -225,9 +225,16 @@ def check_scope_registered(conn, scope: dict) -> None:
         if row is None:
             raise ValueError(
                 f"tenant {scope['tenant_id']!r} is not registered. "
+                f"Full scope attempted: tenant={scope['tenant_id']!r} "
+                f"application={scope['application_id']!r} "
+                f"user={scope['user_id']!r}. "
                 "Register it first (tutorial, Part 2, Step 5): "
                 "INSERT INTO rag.tenants (tenant_id, name) VALUES "
-                f"({scope['tenant_id']!r}, '<name>');")
+                f"({scope['tenant_id']!r}, '<name>'); or run "
+                "seed_registry.sql (it registers all 9 pairs). "
+                "To see what IS registered, as aipostgres: "
+                "SELECT tenant_id FROM rag.tenants; "
+                "SELECT application_id, tenant_id FROM rag.applications;")
         if row[1] != "active":
             raise ValueError(
                 f"tenant {scope['tenant_id']!r} is {row[1]!r}, not active.")
@@ -238,10 +245,17 @@ def check_scope_registered(conn, scope: dict) -> None:
         if row is None:
             raise ValueError(
                 f"application {scope['application_id']!r} is not registered. "
+                f"Full scope attempted: tenant={scope['tenant_id']!r} "
+                f"application={scope['application_id']!r} "
+                f"user={scope['user_id']!r}. "
                 "Register it first (tutorial, Part 2, Step 5): "
                 "INSERT INTO rag.applications (application_id, tenant_id, "
                 f"name) VALUES ({scope['application_id']!r}, "
-                f"{scope['tenant_id']!r}, '<name>');")
+                f"{scope['tenant_id']!r}, '<name>'); or run "
+                "seed_registry.sql (it registers all 9 pairs). "
+                "To see what IS registered, as aipostgres: "
+                "SELECT tenant_id FROM rag.tenants; "
+                "SELECT application_id, tenant_id FROM rag.applications;")
         if row[1] != "active":
             raise ValueError(
                 f"application {scope['application_id']!r} is {row[1]!r}, "
