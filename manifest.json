@@ -1,6 +1,6 @@
 {
   "format_version": 2,
-  "created_at_utc": "2026-12-08T03:07:06.878514+00:00",
+  "created_at_utc": "2026-12-09T07:03:13.016457+00:00",
   "model": "bge-m3",
   "dim": 1024,
   "scope": {
@@ -17,9 +17,9 @@
       "chunks": 3
     },
     {
-      "file": "Standard Note_20260622.xlsx",
-      "sha256": "60c9928d9d31dac3812d6ed983a1d2c3d97ba07889877b0e23614205d159d5af",
-      "chunks": 587
+      "file": "Product code for AI test .xlsx",
+      "sha256": "51444ce25992913590a4391ec9159f9eba51cfbcc804f56d8fc678b05fc705ea",
+      "chunks": 382
     },
     {
       "file": "test_chs.md",
@@ -47,11 +47,11 @@
       "chunks": 1
     }
   ],
-  "total_chunks": 595,
+  "total_chunks": 390,
   "chunks_by_language": {
-    "zh-Hans": 591,
+    "zh-Hans": 378,
+    "en": 9,
     "zh-Hant": 1,
-    "en": 1,
     "th": 1,
     "vi": 1
   },
